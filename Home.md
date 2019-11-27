@@ -1,1 +1,1 @@
-Welcome to the AI wiki!
+[Setup](https://github.com/trainesb/AI/wiki/Setup)
