@@ -31,3 +31,9 @@ visualize dataset
 ```
 fig = tfds.show_examples(info, dataset)
 ```
+| Label | Class     |
+| ----- |:---------:|
+| 0     | aeroplane |
+| 1     | bicycle   |
+| 2     | bird      |
+...
