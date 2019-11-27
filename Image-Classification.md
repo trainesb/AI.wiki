@@ -56,3 +56,9 @@ for tr in train_data.take(1):
   plt.show()
 ```
 Pixel value falls between 0 and 255, scale it so it falls between 0 and 1.
+```
+for train in train_data.take(1):
+  train_image = train["image"]
+  train_image = tf.image.convert_image_dtype(train_image, tf.float32)
+  print(train_image)
+```
