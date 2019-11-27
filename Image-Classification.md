@@ -17,15 +17,14 @@ print(tf.__version__)
 ```
 
 ## Import Dataset
-For this example I will be using [_voc_](https://www.tensorflow.org/datasets/catalog/voc)
+For this example I will be using [_voc_](https://www.tensorflow.org/datasets/catalog/voc).
+Download the dataset into data/ dir, then load both the train and test data
 ```python
-dataset, info = tfds.load(name='voc', split='train', data_dir='data', with_info=True)
-print(info)
-print(info.features)
-test_data = info.splits['test']
-print(test_data)
-train_data = info.splits['train']
-print(train_data)
+train_data, train_info = tfds.load(name='voc', split='train', data_dir='data', with_info=True)
+test_data, test_info = tfds.load(name='voc', split='test', data_dir='data', with_info=True)
+
+print(train_info)
+print(test_info)
 ```
 visualize dataset
 ```
@@ -41,4 +40,8 @@ fig = tfds.show_examples(info, dataset)
 class names aren't included in the data set so store them for later
 ```
 class_names = ['aeroplane', 'bicycle', 'bird', 'boat', 'bottle', 'bus', 'car', 'cat', 'chair', 'cow', 'diningtable', 'dog', 'horse', 'motorbike', 'person', 'pottedplant', 'sheep', 'sofa', 'train', 'tvmonitor']
+```
+## Explore the Data
+```
+print(train_info.features['image'].shape)
 ```
