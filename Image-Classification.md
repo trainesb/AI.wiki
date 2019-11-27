@@ -14,4 +14,8 @@ print(tf.__version__)
 ```
 
 ## Import Dataset
-For this example I will be using _open_images_v4_ which contains ~9M images which are annotated with image-level labels and object bounding box.
+For this example I will be using [_open_images_v4_](https://www.tensorflow.org/datasets/catalog/open_images_v4) which contains ~9M images which are annotated with image-level labels and object bounding box.
+```python
+open_images_v4 = keras.datasets.open_images_v4
+(train_images, train_labels), (test_images, test_labels) = open_images_v4.load_data()
+```
