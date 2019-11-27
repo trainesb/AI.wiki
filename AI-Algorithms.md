@@ -1,6 +1,6 @@
 **1. Neural Networks**
 
-**2. Reinforcement Learning**
+**2. [Reinforcement Learning](https://github.com/trainesb/AI/wiki/Reinforcement-Learning)**
 
 **3. LSTMs**
 
