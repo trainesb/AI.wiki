@@ -35,6 +35,11 @@ Choose what package you want to install:
  ```
  python -c "import tensorflow as tf;print(tf.reduce_sum(tf.random.normal([1000, 1000])))"
  ```
+
+## Install matplotlib
+```python
+pip install --upgrade matplotlib
+```
  
  ## [Datasets](https://github.com/tensorflow/datasets) 
  Install tensorflow_datasets
