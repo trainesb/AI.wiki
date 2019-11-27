@@ -19,7 +19,7 @@
  - **Value (V):** Expected long-term return with discount, as opposed to the short-term reward ```R```
    - **```Vπ(s)```:** The expected long-term return of the current state under policy ```π```.
    - "In the long run, we are all dead." -> therefore future rewards must appreciate
- - **Q-value or action-value (Q):** similar to value, but accepts an extra parameter, the current action ```a```
+ - **Q-value or action-value (Q):** similar to value, but accepts the current action ```a``` as an extra parameter
    - **```Qπ(s, a)```:** the long-term return of an action tacking action ```a``` under policy ```π``` from the current state ```s```.
    - Maps state-action pairs to rewards
  - **Trajectory:** A sequence of states and actions that influence those states.
