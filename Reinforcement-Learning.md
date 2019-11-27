@@ -1,4 +1,4 @@
-# Reinforcement Learning
+# Reinforcement Learning Definition
 
 - **Agent:** takes actions
    - A drone making a delivery
