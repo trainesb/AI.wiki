@@ -19,14 +19,15 @@ print(tf.__version__)
 ## Import Dataset
 For this example I will be using [_wider_face_](https://www.tensorflow.org/datasets/catalog/wider_face)
 ```python
-# Construct a tf.data.Dataset
-dataset = tfds.load(name='wider_face', split='train', shuffle_files=True)
-
-# Build input pipeline
-dataset = dataset.shuffle(1000).batch(128).prefetch(10)
-for features in dataset.take(1):
-  images = features['image']
-  label = features['label']
-  print(features)
-  print('\n')
+dataset = tfds.load(name='wider_face:0.1.0', split='train', with_info=True)
+print(info)
+print(info.features)
+	# OR
+dataset_builder = tfds.builder("wider_face:0.1.0")
+dataset_builder.download_and_prepare()
+data = dataset_builder.as_dataset(split='train')
+data
+info = dataset_builder.info
+print(info)
+print(info.features)
 ```
