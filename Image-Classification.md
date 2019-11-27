@@ -22,9 +22,9 @@ For this example I will be using [_wider_face_](https://www.tensorflow.org/datas
 dataset = tfds.load(name='wider_face:0.1.0', split='train', with_info=True)
 print(info)
 print(info.features)
-'''
+```
           OR
-'''python
+```python
 dataset_builder = tfds.builder("wider_face:0.1.0")
 dataset_builder.download_and_prepare()
 data = dataset_builder.as_dataset(split='train')
