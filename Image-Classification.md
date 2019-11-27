@@ -45,3 +45,13 @@ class_names = ['aeroplane', 'bicycle', 'bird', 'boat', 'bottle', 'bus', 'car', '
 ```
 print(train_info.features['image'].shape)
 ```
+## Preprocess the Data
+```
+for tr in train_data.take(1):
+  img = tr["image"]
+  plt.figure()
+  plt.imshow(img)
+  plt.colorbar()
+  plt.grid(False)
+  plt.show()
+```
