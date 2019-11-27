@@ -37,7 +37,7 @@ Choose what package you want to install:
  ```
 
 ## Install matplotlib
-```python
+```
 pip install --upgrade matplotlib
 ```
  
