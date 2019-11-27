@@ -1,5 +1,3 @@
-# AI
-
 ## Setup Virtual Enviornment
 Install _Virtualenv_
 ```
