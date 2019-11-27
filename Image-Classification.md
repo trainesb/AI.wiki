@@ -55,3 +55,4 @@ for tr in train_data.take(1):
   plt.grid(False)
   plt.show()
 ```
+Pixel value falls between 0 and 255, scale it so it falls between 0 and 1.
