@@ -37,3 +37,8 @@ fig = tfds.show_examples(info, dataset)
 | 1     | bicycle   |
 | 2     | bird      |
 ...
+
+class names aren't included in the data set so store them for later
+```
+class_names = ['aeroplane', 'bicycle', 'bird', 'boat', 'bottle', 'bus', 'car', 'cat', 'chair', 'cow', 'diningtable', 'dog', 'horse', 'motorbike', 'person', 'pottedplant', 'sheep', 'sofa', 'train', 'tvmonitor']
+```
