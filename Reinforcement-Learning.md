@@ -1,6 +1,4 @@
-Goal-oriented algorithms, that learns how to obtain a goal or optimize along a particular dimension (Get the most points throughout the whole game)
-
-## Reinforcement Learning
+# Reinforcement Learning
 
 - **Agent:** takes actions
    - A drone making a delivery
