@@ -25,3 +25,4 @@ Goal-oriented algorithms, that learns how to obtain a goal or optimize along a p
    - Maps state-action pairs to rewards
  - **Trajectory:** A sequence of states and actions that influence those states.
 
+![simple RL schema](https://skymind.ai/images/wiki/simple_RL_schema.png)
