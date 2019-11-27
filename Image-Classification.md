@@ -19,19 +19,13 @@ print(tf.__version__)
 ## Import Dataset
 For this example I will be using [_voc_](https://www.tensorflow.org/datasets/catalog/voc)
 ```python
-dataset = tfds.load(name='voc', split='train', data_dir='data', with_info=True)
+dataset, info = tfds.load(name='voc', split='train', data_dir='data', with_info=True)
 print(info)
 print(info.features)
-```
-OR
-```python
-dataset_builder = tfds.builder("voc")
-dataset_builder.download_and_prepare()
-data = dataset_builder.as_dataset(split='train')
-data
-info = dataset_builder.info
-print(info)
-print(info.features)
+test_data = info.splits['test']
+print(test_data)
+train_data = info.splits['train']
+print(train_data)
 ```
 visualize dataset
 ```
