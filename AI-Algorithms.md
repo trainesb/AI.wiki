@@ -1,19 +1,9 @@
-**1. Linear Regression**
+**1. Neural Networks**
 
-**2. Logistic Regression**
+**2. Reinforcement Learning**
 
-**3. Linear Discriminant Analysis**
+**3. LSTMs**
 
-**4. Decision Trees**
+**4. Convolutional Networks (CNNs)**
 
-**5. Naive Bayes**
-
-**6. K-Nearest Neighbors**
-
-**7. Learning Vector Quantization**
-
-**8. Support Vector Machines**
-
-**9. Bagging & Random Forest**
-
-**10. Deep Neural Networks**
+**5. General Adversarial Networks (GANs)**
