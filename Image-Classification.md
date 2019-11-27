@@ -12,3 +12,6 @@ import matplotlib.pyplot as plt
 
 print(tf.__version__)
 ```
+
+## Import Dataset
+For this example I will be using _open_images_v4_ which contains ~9M images which are annotated with image-level labels and object bounding box.
