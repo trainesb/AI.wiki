@@ -19,5 +19,8 @@ Learns the data given the answers or labels to test against.
             * Population Growth Prediction
             * Estimating Life Expectancy
 
-### Un-Supervised Learning - Uses data to make predictions without knowing the answers prior.
-  1) Reinforcement Learning - A reward is given for each correct prediction, increasing the models accuracy.
+### Un-Supervised Learning 
+Uses data to make predictions without knowing the answers prior.
+
+### Reinforcement Learning 
+A reward is given for each correct prediction, increasing the models accuracy.
