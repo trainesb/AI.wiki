@@ -11,6 +11,8 @@
   8) Loop 4-7 Until Happy with Results
   9) Use the Model to Predict Something
 
+![](https://www.guru99.com/images/tensorflow/082918_1102_WhatisMachi5.png)
+
 [AI Algorithms](https://github.com/trainesb/AI/wiki/AI-Algorithms)
 
 [Setup](https://github.com/trainesb/AI/wiki/Setup)
