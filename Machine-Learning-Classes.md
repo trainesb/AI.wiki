@@ -2,7 +2,7 @@
 
 ## Classes
   1) Supervised Learning - Learns the data given the answers or labels to test against.
-    a) Classification - Output is categorical (True or False).
+    A) Classification - Output is categorical (True or False).
       - Algorithms
       - Examples
         * Image Classification
