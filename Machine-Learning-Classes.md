@@ -2,13 +2,13 @@
 
 ## Classes
   1) Supervised Learning - Learns the data given the answers or labels to test against.
-    A) Classification - Output is categorical (True or False).
-      - Algorithms
-      - Examples
-        * Image Classification
-        * Identity Fraud Detection
-        * Customer Retention
-        * Diagnostics
+      a) Classification - Output is categorical (True or False).
+          - Algorithms
+          - Examples
+              * Image Classification
+              * Identity Fraud Detection
+              * Customer Retention
+              * Diagnostics
     b) Regression - Output is a continuous sequence of data.
       - Algorithms
       - Examples
