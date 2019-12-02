@@ -1,7 +1,8 @@
 ![](https://www.guru99.com/images/tensorflow/082918_1102_WhatisMachi5.png)
 
 ## Classes
-### Supervised Learning - Learns the data given the answers or labels to test against.
+### Supervised Learning
+Learns the data given the answers or labels to test against.
   1) Classification - Output is categorical (True or False).
       - Algorithms
       - Examples
